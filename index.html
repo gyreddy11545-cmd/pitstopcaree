@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PITSTOP CARE | Car Wash, Repair, Detailing, Decors &amp; Modifications in Rayachoty</title>
+  <meta name="description" content="PITSTOP CARE — Your Car. Our Care. Every Time. Professional car wash, car repair, detailing, decors, and modifications at Chittoor Ring Road, Opposite SR Kalyana Mandapam, Rayachoty. Enquire or book a slot via WhatsApp at +91 8008580053.">
+  <meta name="theme-color" content="#050b1a">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="PITSTOP CARE | Your Car. Our Care. Every Time.">
+  <meta property="og:description" content="Car Wash, Car Repair, Car Detailing, Car Decors &amp; Car Modifications in Rayachoty. Book your service enquiry slot online.">
+  <meta property="og:type" content="website">
+
+  <!-- Inline SVG Favicon (No external request needed) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230b1a3d'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050b1a'/%3E%3Crect x='3' y='3' width='58' height='58' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Cpath d='M18 42V22h13c6.2 0 10.2 3.3 10.2 8.7 0 5.3-4 8.7-10.2 8.7h-6.2V42H18zm6.8-8h5.7c2.4 0 3.9-1.2 3.9-3.3s-1.5-3.3-3.9-3.3h-5.7V34z' fill='%23ffffff'/%3E%3Ccircle cx='46' cy='42' r='4' fill='%2338bdf8'/%3E%3C/svg%3E">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background Glow Orbs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-1"></span>
+    <span class="ambient-orb orb-2"></span>
+    <span class="ambient-orb orb-3"></span>
+  </div>
+
+  <!-- Floating Glass Top Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="floating-nav glass-surface" aria-label="Primary navigation">
+      <a href="#home" class="brand-logo" aria-label="PITSTOP CARE Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" rx="10" stroke="url(#brandGrad)" stroke-width="2.2"/>
+            <path d="M11.5 25V11.5h7.2c3.5 0 5.8 1.9 5.8 4.9 0 3-2.3 4.9-5.8 4.9h-3.4V25h-3.8zm3.8-6.9h3.1c1.4 0 2.3-.7 2.3-1.8 0-1.2-.9-1.8-2.3-1.8h-3.1v3.6z" fill="#ffffff"/>
+            <circle cx="25.5" cy="24" r="2.2" fill="#38bdf8"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#60a5fa"/>
+                <stop offset="1" stop-color="#38bdf8"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">PITSTOP CARE</span>
+          <span class="brand-sub">Rayachoty</span>
+        </span>
+      </a>
+
+      <ul class="nav-inline-links" aria-label="Quick section links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Book a Slot</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-liquid btn-sm nav-book-cta">Book Slot</a>
+        <button
+          type="button"
+          class="menu-toggle glass-pill"
+          id="menuToggleBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="sideNavOverlay"
+        >
+          <span class="menu-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span class="menu-label">Menu</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Animated Overlay Side Navigation Drawer -->
+  <div class="side-nav-backdrop" id="sideNavBackdrop" hidden></div>
+  <aside
+    class="side-nav-overlay glass-surface"
+    id="sideNavOverlay"
+    aria-label="Mobile and overlay navigation"
+    aria-hidden="true"
+  >
+    <div class="side-nav-header">
+      <div class="brand-text">
+        <span class="brand-name">PITSTOP CARE</span>
+        <span class="brand-sub">Your Car. Our Care. Every Time.</span>
+      </div>
+      <button
+        type="button"
+        class="side-nav-close glass-pill"
+        id="sideNavCloseBtn"
+        aria-label="Close navigation menu"
+      >
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav aria-label="Overlay menu links">
+      <ul class="side-nav-links">
+        <li><a href="#home" class="side-nav-link"><span>01</span> Home</a></li>
+        <li><a href="#about" class="side-nav-link"><span>02</span> About</a></li>
+        <li><a href="#services" class="side-nav-link"><span>03</span> Services</a></li>
+        <li><a href="#gallery" class="side-nav-link"><span>04</span> Gallery</a></li>
+        <li><a href="#booking" class="side-nav-link"><span>05</span> Book a Slot</a></li>
+        <li><a href="#contact" class="side-nav-link"><span>06</span> Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="side-nav-footer">
+      <p class="side-nav-meta">Chittoor Ring Road, Opposite SR Kalyana Mandapam, Rayachoty</p>
+      <div class="side-nav-cta-group">
+        <a href="tel:+918008580053" class="btn btn-glass btn-block">Call +91 8008580053</a>
+        <a href="https://wa.me/918008580053" target="_blank" rel="noopener noreferrer" class="btn btn-liquid btn-block">WhatsApp Enquiry</a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="home" aria-labelledby="heroHeading">
+      <div class="hero-media">
+        <img
+          src="images/hero-garage.jpg"
+          alt="Premium dark automotive detailing studio with overhead LED lighting"
+          class="hero-bg-img"
+          width="1600"
+          height="900"
+          decoding="async"
+        >
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge glass-pill reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Rayachoty &bull; Automotive Care Studio</span>
+        </div>
+
+        <h1 id="heroHeading" class="hero-title reveal">PITSTOP CARE</h1>
+        <p class="hero-tagline reveal">Your Car. Our Care. Every Time.</p>
+        <p class="hero-lead reveal">
+          Precision car wash, mechanical repair, studio-grade detailing, custom decors, and tasteful modifications under one roof at Chittoor Ring Road, Rayachoty.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#booking" class="btn btn-liquid btn-lg">
+            <span>Book Your Slot</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/918008580053" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.52A9.95 9.95 0 1 0 12.04 2zm5.8 14.08c-.25.7-1.43 1.33-1.97 1.41-.5.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.32.38-.45.51-.15.15-.31.31-.13.61.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.02.97.3.15.5.22.57.35.08.13.08.73-.17 1.43z"/>
+            </svg>
+            <span>WhatsApp Enquiry</span>
+          </a>
+        </div>
+
+        <div class="hero-highlights glass-surface reveal">
+          <div class="highlight-item">
+            <span class="highlight-label">Location</span>
+            <span class="highlight-value">Chittoor Ring Road, Rayachoty</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <span class="highlight-label">Direct Enquiry</span>
+            <a href="tel:+918008580053" class="highlight-value">+91 8008580053</a>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <span class="highlight-label">Core Pillars</span>
+            <span class="highlight-value">Wash &bull; Repair &bull; Detailing &bull; Decors &bull; Mods</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Pitstop Care">
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT / INTRO SECTION ==================== -->
+    <section class="section about-section" id="about" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <span class="section-eyebrow">About Pitstop Care</span>
+            <h2 id="aboutHeading" class="section-title">Dedicated Care for Every Drive</h2>
+            <p class="section-description">
+              Founded by <strong>Yashwanth Reddy</strong>, <strong>PITSTOP CARE</strong> is built to give car owners in Rayachoty and surrounding areas a clean, reliable destination for complete vehicle upkeep and styling.
+            </p>
+            <p class="about-body">
+              From routine high-pressure foam washes and mechanical inspections to multi-stage paint correction, cabin decors, and bespoke exterior upgrades, every vehicle is handled with systematic attention to finish and function.
+            </p>
+          </div>
+
+          <div class="about-pillars reveal">
+            <article class="pillar-card glass-surface">
+              <div class="pillar-icon" aria-hidden="true">01</div>
+              <h3>Structured Process</h3>
+              <p>Clear inspection before work begins, tailored to your car&rsquo;s paint, cabin, and mechanical needs.</p>
+            </article>
+            <article class="pillar-card glass-surface">
+              <div class="pillar-icon" aria-hidden="true">02</div>
+              <h3>Complete Under One Roof</h3>
+              <p>Five specialized divisions covering daily wash care, repairs, detailing, decors, and modifications.</p>
+            </article>
+            <article class="pillar-card glass-surface">
+              <div class="pillar-icon" aria-hidden="true">03</div>
+              <h3>Direct Communication</h3>
+              <p>Quick slot enquiries and direct WhatsApp coordination with our Rayachoty workshop team.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="section services-section" id="services" aria-labelledby="servicesHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Our Services</span>
+          <h2 id="servicesHeading" class="section-title">Five Specialized Automotive Divisions</h2>
+          <p class="section-description">
+            Choose the service your vehicle requires and jump directly to our booking form with your selection prefilled.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: Car Wash -->
+          <article class="service-card glass-surface reveal">
+            <div class="service-media">
+              <img
+                src="images/service-wash.jpg"
+                alt="High-pressure foam car wash in a clean detailing bay"
+                loading="lazy"
+                width="800"
+                height="600"
+                decoding="async"
+              >
+              <span class="service-index">01</span>
+            </div>
+            <div class="service-body">
+              <h3>Car Wash</h3>
+              <p>
+                pH-neutral snow foam pre-wash, controlled high-pressure rinsing, wheel barrel cleaning, and scratch-safe microfiber drying to preserve paint clarity.
+              </p>
+              <button type="button" class="btn btn-liquid service-book-btn" data-service="Car Wash">
+                Book Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 2: Car Repair -->
+          <article class="service-card glass-surface reveal">
+            <div class="service-media">
+              <img
+                src="images/service-repair.jpg"
+                alt="Modern automotive repair bay with diagnostic equipment"
+                loading="lazy"
+                width="800"
+                height="600"
+                decoding="async"
+              >
+              <span class="service-index">02</span>
+            </div>
+            <div class="service-body">
+              <h3>Car Repair</h3>
+              <p>
+                Periodic maintenance, diagnostics, brake and suspension checks, fluid replacements, and reliable mechanical repairs to keep your vehicle road-ready.
+              </p>
+              <button type="button" class="btn btn-liquid service-book-btn" data-service="Car Repair">
+                Book Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 3: Car Detailing -->
+          <article class="service-card glass-surface reveal">
+            <div class="service-media">
+              <img
+                src="images/service-detailing.jpg"
+                alt="Dual-action polishing machine restoring glossy metallic paint"
+                loading="lazy"
+                width="800"
+                height="600"
+                decoding="async"
+              >
+              <span class="service-index">03</span>
+            </div>
+            <div class="service-body">
+              <h3>Car Detailing</h3>
+              <p>
+                Paint decontamination, machine compounding and polishing, swirl-mark reduction, protective coatings, and deep interior steam sanitization.
+              </p>
+              <button type="button" class="btn btn-liquid service-book-btn" data-service="Car Detailing">
+                Book Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 4: Car Decors -->
+          <article class="service-card glass-surface reveal">
+            <div class="service-media">
+              <img
+                src="images/service-decors.jpg"
+                alt="Custom car interior leather upholstery and ambient lighting"
+                loading="lazy"
+                width="800"
+                height="600"
+                decoding="async"
+              >
+              <span class="service-index">04</span>
+            </div>
+            <div class="service-body">
+              <h3>Car Decors</h3>
+              <p>
+                Tailored seat covers, custom floor mats, ambient cabin lighting, infotainment accessories, sun films, and interior comfort enhancements.
+              </p>
+              <button type="button" class="btn btn-liquid service-book-btn" data-service="Car Decors">
+                Book Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 5: Car Modifications -->
+          <article class="service-card glass-surface reveal">
+            <div class="service-media">
+              <img
+                src="images/service-modifications.jpg"
+                alt="Custom modified sports coupe with alloy wheels and aerodynamic styling"
+                loading="lazy"
+                width="800"
+                height="600"
+                decoding="async"
+              >
+              <span class="service-index">05</span>
+            </div>
+            <div class="service-body">
+              <h3>Car Modifications</h3>
+              <p>
+                Alloy wheel upgrades, body kits, lighting retrofits, aesthetic wraps, and performance-oriented visual styling crafted to match your build vision.
+              </p>
+              <button type="button" class="btn btn-liquid service-book-btn" data-service="Car Modifications">
+                Book Now
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY SECTION ==================== -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="galleryHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Visual Showcase</span>
+          <h2 id="galleryHeading" class="section-title">Equipment, Workshop &amp; Craft</h2>
+          <p class="section-description">
+            Explore the equipment standards, detailing stages, repair bays, cabin decors, and styling work represented across our five divisions.
+          </p>
+          <p class="gallery-disclaimer">
+            Note: Gallery photographs are illustrative workshop &amp; equipment imagery representing our service categories and are not claimed as Pitstop Care customer project archives.
+          </p>
+        </div>
+
+        <div class="gallery-filters reveal" role="tablist" aria-label="Filter gallery by service category">
+          <button type="button" class="filter-chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-chip" data-filter="wash" role="tab" aria-selected="false">Wash &amp; Equipment</button>
+          <button type="button" class="filter-chip" data-filter="detailing" role="tab" aria-selected="false">Detailing &amp; Interior</button>
+          <button type="button" class="filter-chip" data-filter="repair" role="tab" aria-selected="false">Repair</button>
+          <button type="button" class="filter-chip" data-filter="custom" role="tab" aria-selected="false">Decors &amp; Mods</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item glass-surface reveal" data-category="wash">
+            <button type="button" class="gallery-trigger" data-title="Professional Pressure Washer &amp; Detailing Station" data-caption="Wall-mounted pressure washers, foam cannons, rotary polishers, and plush microfiber inventory.">
+              <img src="images/gallery-equipment.jpg" alt="Organized car washing pressure washers, foam cannons, and polishing tools" loading="lazy" width="800" height="600" decoding="async">
+              <figcaption class="gallery-caption">
+                <span class="gallery-tag">Wash &amp; Equipment</span>
+                <strong>Pressure Washers &amp; Tooling</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item glass-surface reveal" data-category="wash">
+            <button type="button" class="gallery-trigger" data-title="Snow Foam Pre-Wash &amp; High-Pressure Rinse" data-caption="Thick snow foam lifts road grime safely before contact washing.">
+              <img src="images/service-wash.jpg" alt="Snow foam wash and pressure rinse on a dark sedan" loading="lazy" width="800" height="600" decoding="async">
+              <figcaption class="gallery-caption">
+                <span class="gallery-tag">Car Wash</span>
+                <strong>Foam Wash &amp; Pressure Rinse</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item glass-surface reveal" data-category="detailing">
+            <button type="button" class="gallery-trigger" data-title="Machine Polishing &amp; Paint Correction" data-caption="Dual-action polishing under inspection lighting for deep mirror gloss.">
+              <img src="images/service-detailing.jpg" alt="Polishing machine restoring glossy metallic car paint" loading="lazy" width="800" height="600" decoding="async">
+              <figcaption class="gallery-caption">
+                <span class="gallery-tag">Car Detailing</span>
+                <strong>Machine Polishing &amp; Gloss</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item glass-surface reveal" data-category="detailing">
+            <button type="button" class="gallery-trigger" data-title="Interior Deep Cleaning &amp; Leather Care" data-caption="Soft brush agitation and steam detailing for steering wheels, vents, and upholstery.">
+              <img src="images/gallery-interior.jpg" alt="Interior steam cleaning and brush detailing on leather steering wheel" loading="lazy" width="800" height="600" decoding="async">
+              <figcaption class="gallery-caption">
+                <span class="gallery-tag">Interior Care</span>
+                <strong>Steam &amp; Cabin Detailing</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item glass-surface reveal" data-category="repair">
+            <button type="button" class="gallery-trigger" data-title="Diagnostics &amp; Mechanical Service Bay" data-caption="Clean workshop layout equipped for engine inspection, diagnostics, and periodic servicing.">
+              <img src="images/service-repair.jpg" alt="Clean automotive repair bay with open hood and diagnostic tools" loading="lazy" width="800" height="600" decoding="async">
+              <figcaption class="gallery-caption">
+                <span class="gallery-tag">Car Repair</span>
+                <strong>Diagnostics &amp; Repair Bay</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item glass-surface reveal" data-category="custom">
+            <button type="button" class="gallery-trigger" data-title="Cabin Decors &amp; Ambient Styling" data-caption="Tailored interior upholstery, floor protection, and subtle ambient lighting upgrades.">
+              <img src="images/service-decors.jpg" alt="Luxury car cabin with custom seat covers and ambient blue lighting" loading="lazy" width="800" height="600" decoding="async">
+              <figcaption class="gallery-caption">
+                <span class="gallery-tag">Car Decors</span>
+                <strong>Interior Upholstery &amp; Lighting</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item glass-surface reveal" data-category="custom">
+            <button type="button" class="gallery-trigger" data-title="Exterior Styling &amp; Modifications" data-caption="Forged alloy wheels, aerodynamic splitters, and custom exterior detailing.">
+              <img src="images/service-modifications.jpg" alt="Modified sports coupe with alloy wheels and aerodynamic kit" loading="lazy" width="800" height="600" decoding="async">
+              <figcaption class="gallery-caption">
+                <span class="gallery-tag">Car Modifications</span>
+                <strong>Wheels, Aero &amp; Styling</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item glass-surface reveal" data-category="detailing">
+            <button type="button" class="gallery-trigger" data-title="Studio Inspection Lighting Environment" data-caption="Controlled studio lighting highlights paint surface clarity during detailing work.">
+              <img src="images/hero-garage.jpg" alt="Automotive detailing bay with overhead hexagonal LED lighting" loading="lazy" width="1600" height="900" decoding="async">
+              <figcaption class="gallery-caption">
+                <span class="gallery-tag">Detailing Studio</span>
+                <strong>Inspection Lighting Bay</strong>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BOOKING SYSTEM SECTION ==================== -->
+    <section class="section booking-section" id="booking" aria-labelledby="bookingHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Appointment Enquiry</span>
+          <h2 id="bookingHeading" class="section-title">Book Your Service Slot</h2>
+          <p class="section-description">
+            Select your preferred service, date, and time window. Submitting generates a pre-filled WhatsApp enquiry directly to PITSTOP CARE.
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <!-- Booking Information & Demo Notice Panel -->
+          <div class="booking-info-panel glass-surface reveal">
+            <div class="demo-notice" role="note">
+              <div class="demo-notice-title">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 16v-4M12 8h.01"/>
+                </svg>
+                <span>Enquiry &amp; Scheduling Notice</span>
+              </div>
+              <p>
+                <strong>Frontend Demo Mode:</strong> Slot requests submitted here are <strong>booking enquiries</strong> and are <strong>not confirmed appointments</strong> until approved by PITSTOP CARE via WhatsApp or phone.
+              </p>
+              <p>
+                When connected to a backend booking database, confirmed slots are locked in real time to prevent double booking across customers. In this browser demo, your submitted slots are saved locally on this device so you can preview duplicate-slot prevention.
+              </p>
+            </div>
+
+            <div class="booking-steps">
+              <h3>How Your Enquiry Works</h3>
+              <ol>
+                <li><span>1</span> Choose your service and enter your vehicle details.</li>
+                <li><span>2</span> Pick an upcoming date (past dates are blocked) and an available time slot.</li>
+                <li><span>3</span> Submit to review your enquiry summary and launch WhatsApp chat with <strong>+91 8008580053</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="booking-direct-contact">
+              <p>Need immediate assistance before booking?</p>
+              <div class="booking-direct-actions">
+                <a href="tel:+918008580053" class="btn btn-glass">Call +91 8008580053</a>
+                <a href="https://wa.me/918008580053" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Direct WhatsApp</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Booking Form -->
+          <div class="booking-form-card glass-surface reveal">
+            <form id="bookingForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="customerName">Customer Name <span class="required-star" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="customerName"
+                    name="customerName"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                  >
+                  <span class="field-error" id="customerNameError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="mobileNumber">Mobile Number <span class="required-star" aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="mobileNumber"
+                    name="mobileNumber"
+                    placeholder="e.g. 9876543210 or +91 9876543210"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    required
+                  >
+                  <span class="field-error" id="mobileNumberError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="vehicleModel">Vehicle Brand &amp; Model <span class="required-star" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="vehicleModel"
+                    name="vehicleModel"
+                    placeholder="e.g. Hyundai Creta, Maruti Swift"
+                    required
+                  >
+                  <span class="field-error" id="vehicleModelError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="registrationNumber">Vehicle Registration Number <span class="optional-tag">(Optional)</span></label>
+                  <input
+                    type="text"
+                    id="registrationNumber"
+                    name="registrationNumber"
+                    placeholder="e.g. AP 04 AB 1234"
+                    autocomplete="off"
+                  >
+                  <span class="field-error" id="registrationNumberError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="serviceSelect">Service Selection <span class="required-star" aria-hidden="true">*</span></label>
+                  <select id="serviceSelect" name="serviceSelect" required>
+                    <option value="">Select a service...</option>
+                    <option value="Car Wash">Car Wash</option>
+                    <option value="Car Repair">Car Repair</option>
+                    <option value="Car Detailing">Car Detailing</option>
+                    <option value="Car Decors">Car Decors</option>
+                    <option value="Car Modifications">Car Modifications</option>
+                  </select>
+                  <span class="field-error" id="serviceSelectError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="bookingDate">Preferred Booking Date <span class="required-star" aria-hidden="true">*</span></label>
+                  <input
+                    type="date"
+                    id="bookingDate"
+                    name="bookingDate"
+                    required
+                  >
+                  <span class="field-error" id="bookingDateError" role="alert"></span>
+                </div>
+              </div>
+
+              <!-- Time Slot Selection -->
+              <div class="form-group slot-group">
+                <div class="slot-header">
+                  <label id="timeSlotLabel">Available Time Slot <span class="required-star" aria-hidden="true">*</span></label>
+                  <button type="button" class="reset-demo-btn" id="resetDemoSlotsBtn" hidden>Clear local demo locks</button>
+                </div>
+                <input type="hidden" id="selectedTimeSlot" name="selectedTimeSlot" required>
+                <div class="time-slots-grid" id="timeSlotsGrid" role="radiogroup" aria-labelledby="timeSlotLabel">
+                  <!-- Populated and managed dynamically by script.js -->
+                </div>
+                <p class="slot-helper" id="slotHelperText">Select a date first to view available slots.</p>
+                <span class="field-error" id="timeSlotError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="additionalRequirements">Additional Requirements <span class="optional-tag">(Optional)</span></label>
+                <textarea
+                  id="additionalRequirements"
+                  name="additionalRequirements"
+                  rows="3"
+                  placeholder="Describe specific issues, decor preferences, or custom requests..."
+                ></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-liquid btn-lg btn-submit">
+                  <span>Submit Booking Enquiry &amp; Open WhatsApp</span>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <!-- Booking Confirmation Box -->
+            <div class="booking-confirmation glass-surface" id="bookingConfirmation" hidden aria-live="polite">
+              <div class="confirmation-header">
+                <span class="confirmation-badge">Enquiry Prepared &bull; Pending Business Confirmation</span>
+                <button type="button" class="btn-text-reset" id="newEnquiryBtn">Book Another Slot</button>
+              </div>
+              <h3>Thank you! Your Booking Enquiry is Ready</h3>
+              <p class="confirmation-note">
+                This slot request is not confirmed until approved by <strong>PITSTOP CARE</strong>. If WhatsApp did not open automatically, click the button below to send your enquiry to <strong>+91 8008580053</strong>.
+              </p>
+              <dl class="confirmation-summary" id="confirmationSummary"></dl>
+              <div class="confirmation-actions">
+                <a href="https://wa.me/918008580053" target="_blank" rel="noopener noreferrer" id="whatsappProceedBtn" class="btn btn-liquid">
+                  Send Enquiry on WhatsApp
+                </a>
+                <a href="tel:+918008580053" class="btn btn-glass">Call +91 8008580053</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOUNDER SECTION ==================== -->
+    <section class="section founder-section" id="founder" aria-labelledby="founderHeading">
+      <div class="container">
+        <div class="founder-card glass-surface reveal">
+          <div class="founder-portrait-wrap">
+            <div class="founder-profile">
+              <div class="founder-avatar-stage" id="founderAvatarStage" aria-label="Founder portrait of Yashwanth Reddy">
+                <div class="founder-avatar-ring">
+                  <div class="founder-avatar-frame">
+                    <img
+                      src="images/founder-yashwanth.jpg"
+                      alt="Yashwanth Reddy, Founder of PITSTOP CARE"
+                      class="founder-avatar-img"
+                      draggable="false"
+                      loading="lazy"
+                      width="400"
+                      height="400"
+                      decoding="async"
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="founder-nameplate">
+                <p class="founder-nameplate-name">Yashwanth Reddy</p>
+                <p class="founder-nameplate-role">Founder</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="founder-content">
+            <span class="section-eyebrow">Leadership</span>
+            <h2 id="founderHeading" class="section-title">Yashwanth Reddy</h2>
+            <p class="founder-role">Founder, PITSTOP CARE</p>
+            <p class="founder-bio">
+              Yashwanth Reddy founded PITSTOP CARE in Rayachoty with a straightforward focus: providing car owners with dependable service, clean workshop standards, and genuine attention to every vehicle that enters the bay.
+            </p>
+            <p class="founder-bio">
+              Guided by the principle <em>&ldquo;Your Car. Our Care. Every Time.&rdquo;</em>, PITSTOP CARE brings together wash care, mechanical repairs, detailing, interior decors, and custom modifications in one accessible local hub.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact-section" id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Visit or Reach Us</span>
+          <h2 id="contactHeading" class="section-title">Contact PITSTOP CARE</h2>
+          <p class="section-description">
+            Connect directly by phone, WhatsApp, or visit our Rayachoty location on Chittoor Ring Road.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details glass-surface reveal">
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Business</span>
+                <strong class="contact-value">PITSTOP CARE</strong>
+              </li>
+              <li>
+                <span class="contact-label">Founder</span>
+                <strong class="contact-value">Yashwanth Reddy</strong>
+              </li>
+              <li>
+                <span class="contact-label">Address</span>
+                <strong class="contact-value">Chittoor Ring Road, Opposite SR Kalyana Mandapam, Rayachoty.</strong>
+              </li>
+              <li>
+                <span class="contact-label">Phone &amp; WhatsApp</span>
+                <a href="tel:+918008580053" class="contact-value contact-link">+91 8008580053</a>
+              </li>
+            </ul>
+
+            <div class="contact-buttons">
+              <a href="tel:+918008580053" class="btn btn-glass">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Call Now</span>
+              </a>
+              <a href="https://wa.me/918008580053" target="_blank" rel="noopener noreferrer" class="btn btn-liquid">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.52A9.95 9.95 0 1 0 12.04 2zm5.8 14.08c-.25.7-1.43 1.33-1.97 1.41-.5.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.32.38-.45.51-.15.15-.31.31-.13.61.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.02.97.3.15.5.22.57.35.08.13.08.73-.17 1.43z"/>
+                </svg>
+                <span>WhatsApp Enquiry</span>
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Chittoor+Ring+Road,+Opposite+SR+Kalyana+Mandapam,+Rayachoty"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>Google Maps Directions</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-map-card glass-surface reveal">
+            <div class="map-frame-wrap">
+              <iframe
+                title="PITSTOP CARE Location Map — Chittoor Ring Road, Opposite SR Kalyana Mandapam, Rayachoty"
+                src="https://maps.google.com/maps?q=Chittoor+Ring+Road,+Opposite+SR+Kalyana+Mandapam,+Rayachoty&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="map-caption">
+              <span>Chittoor Ring Road, Opposite SR Kalyana Mandapam, Rayachoty</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Chittoor+Ring+Road,+Opposite+SR+Kalyana+Mandapam,+Rayachoty"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Open in Maps &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">PITSTOP CARE</a>
+          <p class="footer-tagline">Your Car. Our Care. Every Time.</p>
+          <p class="footer-founder">Founded by Yashwanth Reddy</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#booking" data-footer-service="Car Wash">Car Wash</a></li>
+            <li><a href="#booking" data-footer-service="Car Repair">Car Repair</a></li>
+            <li><a href="#booking" data-footer-service="Car Detailing">Car Detailing</a></li>
+            <li><a href="#booking" data-footer-service="Car Decors">Car Decors</a></li>
+            <li><a href="#booking" data-footer-service="Car Modifications">Car Modifications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact &amp; Location</h3>
+          <p>Chittoor Ring Road, Opposite SR Kalyana Mandapam, Rayachoty.</p>
+          <p><a href="tel:+918008580053">+91 8008580053</a></p>
+          <p><a href="https://wa.me/918008580053" target="_blank" rel="noopener noreferrer">WhatsApp Chat &rarr;</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> PITSTOP CARE. All rights reserved.</p>
+        <a href="#home" class="back-to-top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Image Lightbox Modal -->
+  <div class="lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content glass-surface">
+      <button type="button" class="lightbox-close glass-pill" id="lightboxCloseBtn" aria-label="Close gallery preview">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <img src="" alt="" id="lightboxImg">
+      <div class="lightbox-meta">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
